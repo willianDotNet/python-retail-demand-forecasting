@@ -1,0 +1,2161 @@
+date,store_id,sku,category,base_price,unit_price,promo_flag,stockout_flag,on_hand_units,units_sold
+2026-01-01,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,43,7
+2026-01-02,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,32,11
+2026-01-03,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,16,16
+2026-01-04,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,63,12
+2026-01-05,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,56,7
+2026-01-06,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,50,6
+2026-01-07,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,42,8
+2026-01-08,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,37,5
+2026-01-09,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,18,19
+2026-01-10,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,63,14
+2026-01-11,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,49,14
+2026-01-12,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,39,10
+2026-01-13,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,34,5
+2026-01-14,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,27,7
+2026-01-15,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,10,17
+2026-01-16,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,49,20
+2026-01-17,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,29,20
+2026-01-18,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,14,15
+2026-01-19,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,160.65,True,True,0,4
+2026-01-20,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,160.65,True,True,0,0
+2026-01-21,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,160.65,True,True,0,0
+2026-01-22,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,48,11
+2026-01-23,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,40,8
+2026-01-24,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,20,20
+2026-01-25,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,70,9
+2026-01-26,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,62,8
+2026-01-27,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,52,10
+2026-01-28,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,40,12
+2026-01-29,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,30,10
+2026-01-30,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,20,10
+2026-01-31,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,68,11
+2026-02-01,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,56,12
+2026-02-02,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,46,10
+2026-02-03,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,35,11
+2026-02-04,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,27,8
+2026-02-05,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,11,16
+2026-02-06,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,50,20
+2026-02-07,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,37,13
+2026-02-08,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,21,16
+2026-02-09,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,151.2,True,False,61,19
+2026-02-10,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,160.65,True,False,48,13
+2026-02-11,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,151.2,True,False,34,14
+2026-02-12,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,23,11
+2026-02-13,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,13,10
+2026-02-14,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,2,11
+2026-02-15,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,45,16
+2026-02-16,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,35,10
+2026-02-17,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,26,9
+2026-02-18,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,20,6
+2026-02-19,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,11,9
+2026-02-20,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,11
+2026-02-21,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,46,13
+2026-02-22,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,34,12
+2026-02-23,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,22,12
+2026-02-24,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,72,9
+2026-02-25,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,4
+2026-02-26,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,0
+2026-02-27,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,43,16
+2026-02-28,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,36,7
+2026-03-01,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,22,14
+2026-03-02,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,160.65,True,False,65,16
+2026-03-03,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,141.75,True,False,53,12
+2026-03-04,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,160.65,True,False,44,9
+2026-03-05,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,37,7
+2026-03-06,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,25,12
+2026-03-07,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,16,9
+2026-03-08,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,66,9
+2026-03-09,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,62,4
+2026-03-10,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,55,7
+2026-03-11,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,49,6
+2026-03-12,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,41,8
+2026-03-13,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,27,14
+2026-03-14,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,13,14
+2026-03-15,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,2,11
+2026-03-16,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,2
+2026-03-17,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,47,12
+2026-03-18,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,40,7
+2026-03-19,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,31,9
+2026-03-20,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,21,10
+2026-03-21,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,10,11
+2026-03-22,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,10
+2026-03-23,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,141.75,True,False,43,16
+2026-03-24,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,151.2,True,False,34,9
+2026-03-25,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,160.65,True,False,22,12
+2026-03-26,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,71,10
+2026-03-27,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,63,8
+2026-03-28,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,54,9
+2026-03-29,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,36,18
+2026-03-30,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,27,9
+2026-03-31,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,22,5
+2026-04-01,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,69,12
+2026-04-02,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,56,13
+2026-04-03,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,4
+2026-04-04,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,49,10
+2026-04-05,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,33,16
+2026-04-06,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,22,11
+2026-04-07,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,73,8
+2026-04-08,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,61,12
+2026-04-09,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,55,6
+2026-04-10,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,44,11
+2026-04-11,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,26,18
+2026-04-12,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,19,7
+2026-04-13,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,160.65,True,False,63,15
+2026-04-14,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,151.2,True,False,55,8
+2026-04-15,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,141.75,True,False,41,14
+2026-04-16,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,30,11
+2026-04-17,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,7,23
+2026-04-18,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,7
+2026-04-19,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,45,14
+2026-04-20,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,36,9
+2026-04-21,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,30,6
+2026-04-22,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,27,3
+2026-04-23,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,18,9
+2026-04-24,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,18
+2026-04-25,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,46,13
+2026-04-26,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,37,9
+2026-04-27,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,26,11
+2026-04-28,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,17,9
+2026-04-29,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,5,12
+2026-04-30,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,5
+2026-05-01,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,43,16
+2026-05-02,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,31,12
+2026-05-03,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,15,16
+2026-05-04,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,160.65,True,False,62,12
+2026-05-05,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,151.2,True,False,47,15
+2026-05-06,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,160.65,True,False,31,16
+2026-05-07,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,17,14
+2026-05-08,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,3,14
+2026-05-09,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,3
+2026-05-10,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,4
+2026-05-11,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,0
+2026-05-12,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,0
+2026-05-13,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,51,8
+2026-05-14,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,42,9
+2026-05-15,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,29,13
+2026-05-16,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,13,16
+2026-05-17,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,13
+2026-05-18,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,0
+2026-05-19,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,50,9
+2026-05-20,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,39,11
+2026-05-21,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,27,12
+2026-05-22,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,16,11
+2026-05-23,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,3,13
+2026-05-24,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,3
+2026-05-25,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,141.75,True,False,43,16
+2026-05-26,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,151.2,True,False,30,13
+2026-05-27,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,141.75,True,False,21,9
+2026-05-28,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,71,9
+2026-05-29,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,55,16
+2026-05-30,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,39,16
+2026-05-31,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,26,13
+2026-06-01,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,17,9
+2026-06-02,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,13,4
+2026-06-03,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,67,5
+2026-06-04,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,56,11
+2026-06-05,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,46,10
+2026-06-06,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,32,14
+2026-06-07,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,15,17
+2026-06-08,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,9,6
+2026-06-09,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,61,7
+2026-06-10,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,52,9
+2026-06-11,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,38,14
+2026-06-12,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,25,13
+2026-06-13,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,7,18
+2026-06-14,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,7
+2026-06-15,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,160.65,True,False,47,12
+2026-06-16,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,160.65,True,True,0,4
+2026-06-17,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,151.2,True,True,0,0
+2026-06-18,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,51,8
+2026-06-19,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,43,8
+2026-06-20,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,30,13
+2026-06-21,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,20,10
+2026-06-22,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,11,9
+2026-06-23,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,3,8
+2026-06-24,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,49,13
+2026-06-25,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,41,8
+2026-06-26,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,26,15
+2026-06-27,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,5,21
+2026-06-28,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,5
+2026-06-29,SOL-RJ-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,0
+2026-01-01,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,95,22
+2026-01-02,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,69,26
+2026-01-03,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,44,25
+2026-01-04,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,149,35
+2026-01-05,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,135,14
+2026-01-06,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,118,17
+2026-01-07,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,96,22
+2026-01-08,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,74,22
+2026-01-09,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,76.42,True,False,32,42
+2026-01-10,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,76.42,True,False,134,38
+2026-01-11,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,76.42,True,False,95,39
+2026-01-12,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,80,15
+2026-01-13,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,61,19
+2026-01-14,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,40,21
+2026-01-15,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,21,19
+2026-01-16,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,126,35
+2026-01-17,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,96,30
+2026-01-18,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,73,23
+2026-01-19,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,True,0,10
+2026-01-20,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,True,0,0
+2026-01-21,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,True,0,0
+2026-01-22,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,119,21
+2026-01-23,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,86,33
+2026-01-24,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,51,35
+2026-01-25,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,152,39
+2026-01-26,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,124,28
+2026-01-27,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,108,16
+2026-01-28,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,87,21
+2026-01-29,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,57,30
+2026-01-30,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,76.42,True,False,18,39
+2026-01-31,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,67.43,True,False,115,43
+2026-02-01,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,76.42,True,False,63,52
+2026-02-02,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,47,16
+2026-02-03,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,158,29
+2026-02-04,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,137,21
+2026-02-05,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,119,18
+2026-02-06,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,87,32
+2026-02-07,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,64,23
+2026-02-08,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,36,28
+2026-02-09,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,156,20
+2026-02-10,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,128,28
+2026-02-11,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,109,19
+2026-02-12,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,83,26
+2026-02-13,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,61,22
+2026-02-14,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,31,30
+2026-02-15,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,147,24
+2026-02-16,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,127,20
+2026-02-17,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,105,22
+2026-02-18,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,90,15
+2026-02-19,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,62,28
+2026-02-20,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,71.92,True,False,29,33
+2026-02-21,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,76.42,True,False,130,39
+2026-02-22,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,67.43,True,False,101,29
+2026-02-23,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,78,23
+2026-02-24,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,53,25
+2026-02-25,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,1,9
+2026-02-26,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,True,0,1
+2026-02-27,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,109,31
+2026-02-28,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,79,30
+2026-03-01,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,56,23
+2026-03-02,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,174,22
+2026-03-03,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,155,19
+2026-03-04,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,138,17
+2026-03-05,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,115,23
+2026-03-06,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,93,22
+2026-03-07,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,75,18
+2026-03-08,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,49,26
+2026-03-09,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,31,18
+2026-03-10,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,16,15
+2026-03-11,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,141,15
+2026-03-12,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,124,17
+2026-03-13,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,71.92,True,False,87,37
+2026-03-14,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,76.42,True,False,54,33
+2026-03-15,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,71.92,True,False,31,23
+2026-03-16,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,4,27
+2026-03-17,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,131,13
+2026-03-18,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,114,17
+2026-03-19,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,89,25
+2026-03-20,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,67,22
+2026-03-21,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,42,25
+2026-03-22,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,14,28
+2026-03-23,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,127,27
+2026-03-24,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,111,16
+2026-03-25,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,87,24
+2026-03-26,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,68,19
+2026-03-27,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,36,32
+2026-03-28,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,5,31
+2026-03-29,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,110,35
+2026-03-30,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,85,25
+2026-03-31,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,64,21
+2026-04-01,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,46,18
+2026-04-02,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,20,26
+2026-04-03,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,67.43,True,True,0,20
+2026-04-04,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,76.42,True,False,94,46
+2026-04-05,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,76.42,True,False,53,41
+2026-04-06,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,33,20
+2026-04-07,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,156,17
+2026-04-08,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,139,17
+2026-04-09,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,110,29
+2026-04-10,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,83,27
+2026-04-11,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,61,22
+2026-04-12,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,32,29
+2026-04-13,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,146,26
+2026-04-14,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,125,21
+2026-04-15,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,106,19
+2026-04-16,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,77,29
+2026-04-17,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,42,35
+2026-04-18,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,12,30
+2026-04-19,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,121,31
+2026-04-20,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,97,24
+2026-04-21,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,79,18
+2026-04-22,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,60,19
+2026-04-23,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,36,24
+2026-04-24,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,76.42,True,True,0,36
+2026-04-25,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,71.92,True,False,79,61
+2026-04-26,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,76.42,True,False,41,38
+2026-04-27,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,15,26
+2026-04-28,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,131,24
+2026-04-29,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,110,21
+2026-04-30,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,85,25
+2026-05-01,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,59,26
+2026-05-02,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,31,28
+2026-05-03,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,4,27
+2026-05-04,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,119,25
+2026-05-05,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,96,23
+2026-05-06,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,74,22
+2026-05-07,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,47,27
+2026-05-08,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,27,20
+2026-05-09,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,4,23
+2026-05-10,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,True,0,10
+2026-05-11,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,True,0,0
+2026-05-12,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,True,0,0
+2026-05-13,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,127,13
+2026-05-14,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,108,19
+2026-05-15,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,76.42,True,False,74,34
+2026-05-16,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,76.42,True,False,56,18
+2026-05-17,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,71.92,True,False,22,34
+2026-05-18,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,5,17
+2026-05-19,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,122,23
+2026-05-20,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,101,21
+2026-05-21,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,81,20
+2026-05-22,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,56,25
+2026-05-23,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,33,23
+2026-05-24,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,7,26
+2026-05-25,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,124,23
+2026-05-26,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,108,16
+2026-05-27,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,91,17
+2026-05-28,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,68,23
+2026-05-29,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,41,27
+2026-05-30,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,17,24
+2026-05-31,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,138,19
+2026-06-01,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,116,22
+2026-06-02,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,102,14
+2026-06-03,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,82,20
+2026-06-04,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,54,28
+2026-06-05,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,71.92,True,False,13,41
+2026-06-06,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,71.92,True,False,118,35
+2026-06-07,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,67.43,True,False,79,39
+2026-06-08,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,61,18
+2026-06-09,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,45,16
+2026-06-10,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,17,28
+2026-06-11,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,True,0,17
+2026-06-12,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,113,27
+2026-06-13,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,84,29
+2026-06-14,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,63,21
+2026-06-15,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,44,19
+2026-06-16,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,True,0,10
+2026-06-17,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,True,0,0
+2026-06-18,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,110,30
+2026-06-19,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,91,19
+2026-06-20,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,54,37
+2026-06-21,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,166,28
+2026-06-22,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,150,16
+2026-06-23,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,131,19
+2026-06-24,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,114,17
+2026-06-25,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,86,28
+2026-06-26,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,71.92,True,False,50,36
+2026-06-27,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,67.43,True,False,147,43
+2026-06-28,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,71.92,True,False,110,37
+2026-06-29,SOL-RJ-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,87,23
+2026-01-01,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,187.43,True,False,47,16
+2026-01-02,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,212.41,True,False,17,30
+2026-01-03,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,187.43,True,True,0,17
+2026-01-04,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,62,14
+2026-01-05,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,47,15
+2026-01-06,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,39,8
+2026-01-07,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,28,11
+2026-01-08,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,20,8
+2026-01-09,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,9,11
+2026-01-10,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,70,15
+2026-01-11,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,53,17
+2026-01-12,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,42,11
+2026-01-13,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,30,12
+2026-01-14,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,18,12
+2026-01-15,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,4,14
+2026-01-16,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,57,23
+2026-01-17,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,41,16
+2026-01-18,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,34,7
+2026-01-19,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,5
+2026-01-20,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,0
+2026-01-21,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,0
+2026-01-22,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,212.41,True,False,54,22
+2026-01-23,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,187.43,True,False,23,31
+2026-01-24,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,187.43,True,True,0,23
+2026-01-25,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,61,15
+2026-01-26,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,45,16
+2026-01-27,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,36,9
+2026-01-28,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,28,8
+2026-01-29,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,13,15
+2026-01-30,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,1,12
+2026-01-31,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,60,17
+2026-02-01,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,42,18
+2026-02-02,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,25,17
+2026-02-03,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,90,11
+2026-02-04,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,72,18
+2026-02-05,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,56,16
+2026-02-06,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,46,10
+2026-02-07,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,27,19
+2026-02-08,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,10,17
+2026-02-09,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,75,11
+2026-02-10,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,61,14
+2026-02-11,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,56,5
+2026-02-12,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,212.41,True,False,38,18
+2026-02-13,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,212.41,True,False,8,30
+2026-02-14,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,212.41,True,True,0,8
+2026-02-15,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,61,15
+2026-02-16,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,41,20
+2026-02-17,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,32,9
+2026-02-18,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,100,8
+2026-02-19,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,90,10
+2026-02-20,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,79,11
+2026-02-21,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,63,16
+2026-02-22,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,45,18
+2026-02-23,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,30,15
+2026-02-24,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,102,4
+2026-02-25,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,5
+2026-02-26,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,0
+2026-02-27,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,65,11
+2026-02-28,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,51,14
+2026-03-01,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,31,20
+2026-03-02,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,88,19
+2026-03-03,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,76,12
+2026-03-04,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,67,9
+2026-03-05,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,187.43,True,False,51,16
+2026-03-06,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,187.43,True,False,36,15
+2026-03-07,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,199.92,True,False,20,16
+2026-03-08,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,90,6
+2026-03-09,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,82,8
+2026-03-10,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,73,9
+2026-03-11,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,62,11
+2026-03-12,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,50,12
+2026-03-13,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,39,11
+2026-03-14,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,26,13
+2026-03-15,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,14,12
+2026-03-16,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,14
+2026-03-17,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,72,4
+2026-03-18,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,64,8
+2026-03-19,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,55,9
+2026-03-20,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,36,19
+2026-03-21,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,23,13
+2026-03-22,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,23
+2026-03-23,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,65,11
+2026-03-24,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,56,9
+2026-03-25,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,47,9
+2026-03-26,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,199.92,True,False,22,25
+2026-03-27,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,187.43,True,True,0,22
+2026-03-28,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,212.41,True,True,0,0
+2026-03-29,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,58,18
+2026-03-30,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,43,15
+2026-03-31,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,32,11
+2026-04-01,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,96,12
+2026-04-02,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,80,16
+2026-04-03,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,5
+2026-04-04,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,53,23
+2026-04-05,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,36,17
+2026-04-06,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,21,15
+2026-04-07,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,85,12
+2026-04-08,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,71,14
+2026-04-09,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,62,9
+2026-04-10,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,40,22
+2026-04-11,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,16,24
+2026-04-12,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,1,15
+2026-04-13,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,64,13
+2026-04-14,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,56,8
+2026-04-15,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,44,12
+2026-04-16,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,187.43,True,False,29,15
+2026-04-17,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,212.41,True,False,6,23
+2026-04-18,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,187.43,True,True,0,6
+2026-04-19,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,53,23
+2026-04-20,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,34,19
+2026-04-21,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,24,10
+2026-04-22,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,84,16
+2026-04-23,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,72,12
+2026-04-24,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,56,16
+2026-04-25,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,37,19
+2026-04-26,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,18,19
+2026-04-27,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,2,16
+2026-04-28,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,61,17
+2026-04-29,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,45,16
+2026-04-30,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,27,18
+2026-05-01,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,81,22
+2026-05-02,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,65,16
+2026-05-03,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,50,15
+2026-05-04,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,32,18
+2026-05-05,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,18,14
+2026-05-06,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,4,14
+2026-05-07,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,199.92,True,False,56,24
+2026-05-08,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,199.92,True,False,30,26
+2026-05-09,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,199.92,True,True,0,30
+2026-05-10,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,5
+2026-05-11,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,0
+2026-05-12,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,0
+2026-05-13,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,65,11
+2026-05-14,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,45,20
+2026-05-15,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,33,12
+2026-05-16,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,20,13
+2026-05-17,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,3,17
+2026-05-18,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,3
+2026-05-19,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,67,9
+2026-05-20,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,56,11
+2026-05-21,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,45,11
+2026-05-22,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,27,18
+2026-05-23,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,5,22
+2026-05-24,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,5
+2026-05-25,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,63,13
+2026-05-26,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,56,7
+2026-05-27,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,48,8
+2026-05-28,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,212.41,True,False,35,13
+2026-05-29,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,199.92,True,False,15,20
+2026-05-30,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,212.41,True,True,0,15
+2026-05-31,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,57,19
+2026-06-01,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,41,16
+2026-06-02,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,33,8
+2026-06-03,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,24,9
+2026-06-04,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,13,11
+2026-06-05,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,4,9
+2026-06-06,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,56,24
+2026-06-07,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,44,12
+2026-06-08,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,32,12
+2026-06-09,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,103,5
+2026-06-10,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,95,8
+2026-06-11,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,85,10
+2026-06-12,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,63,22
+2026-06-13,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,46,17
+2026-06-14,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,28,18
+2026-06-15,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,84,20
+2026-06-16,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,5
+2026-06-17,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,0
+2026-06-18,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,187.43,True,False,60,16
+2026-06-19,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,199.92,True,False,38,22
+2026-06-20,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,199.92,True,False,18,20
+2026-06-21,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,83,11
+2026-06-22,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,68,15
+2026-06-23,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,60,8
+2026-06-24,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,42,18
+2026-06-25,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,30,12
+2026-06-26,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,3,27
+2026-06-27,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,66,13
+2026-06-28,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,56,10
+2026-06-29,SOL-RJ-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,41,15
+2026-01-01,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,82,17
+2026-01-02,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,63,19
+2026-01-03,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,35,28
+2026-01-04,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,126,28
+2026-01-05,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,109,17
+2026-01-06,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,96,13
+2026-01-07,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,83,13
+2026-01-08,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,68,15
+2026-01-09,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,36,32
+2026-01-10,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,135,20
+2026-01-11,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,120,15
+2026-01-12,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,100,20
+2026-01-13,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,85,15
+2026-01-14,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,62,23
+2026-01-15,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,38,24
+2026-01-16,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,128,29
+2026-01-17,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,98,30
+2026-01-18,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,70,28
+2026-01-19,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,95.92,True,True,0,8
+2026-01-20,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,95.92,True,True,0,0
+2026-01-21,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,89.93,True,True,0,0
+2026-01-22,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,95,24
+2026-01-23,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,67,28
+2026-01-24,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,35,32
+2026-01-25,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,131,23
+2026-01-26,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,112,19
+2026-01-27,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,95,17
+2026-01-28,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,80,15
+2026-01-29,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,59,21
+2026-01-30,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,40,19
+2026-01-31,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,134,25
+2026-02-01,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,112,22
+2026-02-02,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,91,21
+2026-02-03,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,77,14
+2026-02-04,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,60,17
+2026-02-05,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,28,32
+2026-02-06,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,121,26
+2026-02-07,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,85,36
+2026-02-08,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,64,21
+2026-02-09,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,89.93,True,False,32,32
+2026-02-10,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,89.93,True,True,0,32
+2026-02-11,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,95.92,True,True,0,0
+2026-02-12,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,105,14
+2026-02-13,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,76,29
+2026-02-14,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,52,24
+2026-02-15,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,28,24
+2026-02-16,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,8,20
+2026-02-17,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,True,0,8
+2026-02-18,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,104,15
+2026-02-19,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,85,19
+2026-02-20,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,58,27
+2026-02-21,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,38,20
+2026-02-22,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,18,20
+2026-02-23,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,4,14
+2026-02-24,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,107,16
+2026-02-25,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,True,0,8
+2026-02-26,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,True,0,0
+2026-02-27,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,96,23
+2026-02-28,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,75,21
+2026-03-01,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,54,21
+2026-03-02,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,95.92,True,False,34,20
+2026-03-03,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,101.92,True,False,12,22
+2026-03-04,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,101.92,True,True,0,12
+2026-03-05,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,96,23
+2026-03-06,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,64,32
+2026-03-07,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,51,13
+2026-03-08,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,37,14
+2026-03-09,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,22,15
+2026-03-10,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,5,17
+2026-03-11,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,111,13
+2026-03-12,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,94,17
+2026-03-13,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,73,21
+2026-03-14,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,40,33
+2026-03-15,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,19,21
+2026-03-16,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,9,10
+2026-03-17,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,121,7
+2026-03-18,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,106,15
+2026-03-19,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,95,11
+2026-03-20,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,71,24
+2026-03-21,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,50,21
+2026-03-22,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,33,17
+2026-03-23,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,89.93,True,False,135,17
+2026-03-24,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,101.92,True,False,114,21
+2026-03-25,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,101.92,True,False,97,17
+2026-03-26,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,80,17
+2026-03-27,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,60,20
+2026-03-28,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,41,19
+2026-03-29,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,143,17
+2026-03-30,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,122,21
+2026-03-31,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,105,17
+2026-04-01,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,89,16
+2026-04-02,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,66,23
+2026-04-03,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,True,0,8
+2026-04-04,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,82,37
+2026-04-05,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,55,27
+2026-04-06,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,27,28
+2026-04-07,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,130,16
+2026-04-08,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,112,18
+2026-04-09,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,92,20
+2026-04-10,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,59,33
+2026-04-11,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,26,33
+2026-04-12,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,True,0,26
+2026-04-13,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,89.93,True,False,89,30
+2026-04-14,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,89.93,True,False,67,22
+2026-04-15,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,95.92,True,False,39,28
+2026-04-16,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,137,21
+2026-04-17,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,103,34
+2026-04-18,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,63,40
+2026-04-19,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,34,29
+2026-04-20,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,11,23
+2026-04-21,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,True,0,11
+2026-04-22,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,105,14
+2026-04-23,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,81,24
+2026-04-24,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,58,23
+2026-04-25,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,31,27
+2026-04-26,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,4,27
+2026-04-27,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,True,0,4
+2026-04-28,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,103,16
+2026-04-29,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,87,16
+2026-04-30,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,57,30
+2026-05-01,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,27,30
+2026-05-02,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,5,22
+2026-05-03,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,True,0,5
+2026-05-04,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,95.92,True,False,92,27
+2026-05-05,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,101.92,True,False,70,22
+2026-05-06,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,95.92,True,False,44,26
+2026-05-07,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,135,28
+2026-05-08,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,105,30
+2026-05-09,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,70,35
+2026-05-10,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,True,0,8
+2026-05-11,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,True,0,0
+2026-05-12,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,True,0,0
+2026-05-13,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,101,18
+2026-05-14,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,83,18
+2026-05-15,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,50,33
+2026-05-16,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,143,26
+2026-05-17,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,116,27
+2026-05-18,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,98,18
+2026-05-19,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,82,16
+2026-05-20,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,66,16
+2026-05-21,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,49,17
+2026-05-22,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,144,24
+2026-05-23,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,121,23
+2026-05-24,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,103,18
+2026-05-25,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,101.92,True,False,78,25
+2026-05-26,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,95.92,True,False,65,13
+2026-05-27,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,101.92,True,False,43,22
+2026-05-28,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,139,23
+2026-05-29,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,114,25
+2026-05-30,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,91,23
+2026-05-31,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,66,25
+2026-06-01,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,45,21
+2026-06-02,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,28,17
+2026-06-03,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,126,21
+2026-06-04,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,115,11
+2026-06-05,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,101,14
+2026-06-06,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,87,14
+2026-06-07,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,66,21
+2026-06-08,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,52,14
+2026-06-09,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,41,11
+2026-06-10,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,30,11
+2026-06-11,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,19,11
+2026-06-12,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,112,26
+2026-06-13,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,94,18
+2026-06-14,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,74,20
+2026-06-15,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,101.92,True,False,46,28
+2026-06-16,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,101.92,True,True,0,8
+2026-06-17,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,95.92,True,True,0,0
+2026-06-18,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,99,20
+2026-06-19,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,82,17
+2026-06-20,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,52,30
+2026-06-21,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,35,17
+2026-06-22,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,13,22
+2026-06-23,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,2,11
+2026-06-24,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,100,21
+2026-06-25,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,79,21
+2026-06-26,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,49,30
+2026-06-27,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,143,25
+2026-06-28,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,124,19
+2026-06-29,SOL-RJ-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,100,24
+2026-01-01,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,33,7
+2026-01-02,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,20,13
+2026-01-03,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,8,12
+2026-01-04,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,46,11
+2026-01-05,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,40,6
+2026-01-06,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,33,7
+2026-01-07,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,28,5
+2026-01-08,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,22,6
+2026-01-09,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,224.25,True,True,0,22
+2026-01-10,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,254.15,True,False,27,22
+2026-01-11,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,254.15,True,False,11,16
+2026-01-12,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,3,8
+2026-01-13,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,45,7
+2026-01-14,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,41,4
+2026-01-15,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,28,13
+2026-01-16,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,12,16
+2026-01-17,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,12
+2026-01-18,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,0
+2026-01-19,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,3
+2026-01-20,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,0
+2026-01-21,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,0
+2026-01-22,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,37,12
+2026-01-23,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,30,7
+2026-01-24,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,14,16
+2026-01-25,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,50,13
+2026-01-26,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,33,17
+2026-01-27,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,25,8
+2026-01-28,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,20,5
+2026-01-29,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,6,14
+2026-01-30,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,239.2,True,True,0,6
+2026-01-31,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,239.2,True,False,23,26
+2026-02-01,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,224.25,True,False,6,17
+2026-02-02,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,6
+2026-02-03,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,41,8
+2026-02-04,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,30,11
+2026-02-05,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,20,10
+2026-02-06,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,56,13
+2026-02-07,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,47,9
+2026-02-08,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,38,9
+2026-02-09,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,29,9
+2026-02-10,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,23,6
+2026-02-11,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,15,8
+2026-02-12,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,59,5
+2026-02-13,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,47,12
+2026-02-14,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,39,8
+2026-02-15,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,31,8
+2026-02-16,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,25,6
+2026-02-17,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,19,6
+2026-02-18,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,62,6
+2026-02-19,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,53,9
+2026-02-20,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,239.2,True,False,39,14
+2026-02-21,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,239.2,True,False,21,18
+2026-02-22,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,224.25,True,False,1,20
+2026-02-23,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,1
+2026-02-24,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,42,7
+2026-02-25,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,3
+2026-02-26,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,0
+2026-02-27,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,37,12
+2026-02-28,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,25,12
+2026-03-01,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,18,7
+2026-03-02,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,65,2
+2026-03-03,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,57,8
+2026-03-04,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,51,6
+2026-03-05,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,43,8
+2026-03-06,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,33,10
+2026-03-07,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,18,15
+2026-03-08,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,58,9
+2026-03-09,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,50,8
+2026-03-10,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,48,2
+2026-03-11,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,38,10
+2026-03-12,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,33,5
+2026-03-13,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,224.25,True,False,10,23
+2026-03-14,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,224.25,True,False,44,15
+2026-03-15,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,254.15,True,False,31,13
+2026-03-16,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,25,6
+2026-03-17,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,24,1
+2026-03-18,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,17,7
+2026-03-19,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,10,7
+2026-03-20,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,45,14
+2026-03-21,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,33,12
+2026-03-22,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,28,5
+2026-03-23,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,22,6
+2026-03-24,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,17,5
+2026-03-25,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,8,9
+2026-03-26,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,52,5
+2026-03-27,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,33,19
+2026-03-28,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,19,14
+2026-03-29,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,59,9
+2026-03-30,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,55,4
+2026-03-31,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,49,6
+2026-04-01,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,44,5
+2026-04-02,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,33,11
+2026-04-03,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,224.25,True,True,0,3
+2026-04-04,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,254.15,True,False,31,18
+2026-04-05,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,254.15,True,False,7,24
+2026-04-06,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,7
+2026-04-07,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,42,7
+2026-04-08,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,33,9
+2026-04-09,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,25,8
+2026-04-10,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,12,13
+2026-04-11,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,4,8
+2026-04-12,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,4
+2026-04-13,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,44,5
+2026-04-14,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,37,7
+2026-04-15,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,31,6
+2026-04-16,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,21,10
+2026-04-17,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,7,14
+2026-04-18,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,7
+2026-04-19,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,36,13
+2026-04-20,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,25,11
+2026-04-21,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,19,6
+2026-04-22,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,64,4
+2026-04-23,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,57,7
+2026-04-24,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,254.15,True,False,38,19
+2026-04-25,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,224.25,True,False,17,21
+2026-04-26,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,224.25,True,True,0,17
+2026-04-27,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,0
+2026-04-28,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,40,9
+2026-04-29,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,31,9
+2026-04-30,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,19,12
+2026-05-01,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,57,11
+2026-05-02,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,45,12
+2026-05-03,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,31,14
+2026-05-04,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,17,14
+2026-05-05,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,10,7
+2026-05-06,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,10
+2026-05-07,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,42,7
+2026-05-08,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,28,14
+2026-05-09,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,20,8
+2026-05-10,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,3
+2026-05-11,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,0
+2026-05-12,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,0
+2026-05-13,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,40,9
+2026-05-14,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,35,5
+2026-05-15,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,254.15,True,False,17,18
+2026-05-16,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,239.2,True,False,49,17
+2026-05-17,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,254.15,True,False,26,23
+2026-05-18,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,16,10
+2026-05-19,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,56,9
+2026-05-20,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,46,10
+2026-05-21,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,37,9
+2026-05-22,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,27,10
+2026-05-23,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,18,9
+2026-05-24,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,6,12
+2026-05-25,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,50,5
+2026-05-26,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,43,7
+2026-05-27,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,37,6
+2026-05-28,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,30,7
+2026-05-29,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,22,8
+2026-05-30,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,17,5
+2026-05-31,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,58,8
+2026-06-01,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,51,7
+2026-06-02,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,45,6
+2026-06-03,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,39,6
+2026-06-04,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,27,12
+2026-06-05,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,254.15,True,False,9,18
+2026-06-06,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,224.25,True,False,38,20
+2026-06-07,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,224.25,True,False,21,17
+2026-06-08,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,19,2
+2026-06-09,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,59,9
+2026-06-10,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,56,3
+2026-06-11,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,52,4
+2026-06-12,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,37,15
+2026-06-13,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,31,6
+2026-06-14,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,22,9
+2026-06-15,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,20,2
+2026-06-16,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,3
+2026-06-17,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,0
+2026-06-18,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,45,4
+2026-06-19,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,31,14
+2026-06-20,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,22,9
+2026-06-21,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,18,4
+2026-06-22,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,6,12
+2026-06-23,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,6
+2026-06-24,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,43,6
+2026-06-25,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,31,12
+2026-06-26,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,254.15,True,False,9,22
+2026-06-27,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,224.25,True,False,43,15
+2026-06-28,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,239.2,True,False,24,19
+2026-06-29,SOL-RJ-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,16,8
+2026-01-01,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,63.92,True,False,105,30
+2026-01-02,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,67.92,True,False,60,45
+2026-01-03,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,22,38
+2026-01-04,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,148,36
+2026-01-05,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,122,26
+2026-01-06,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,99,23
+2026-01-07,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,76,23
+2026-01-08,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,43,33
+2026-01-09,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,43
+2026-01-10,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,118,44
+2026-01-11,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,81,37
+2026-01-12,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,63,18
+2026-01-13,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,208,17
+2026-01-14,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,181,27
+2026-01-15,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,152,29
+2026-01-16,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,114,38
+2026-01-17,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,76,38
+2026-01-18,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,30,46
+2026-01-19,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,12
+2026-01-20,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,0
+2026-01-21,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,63.92,True,True,0,0
+2026-01-22,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,59.93,True,False,119,43
+2026-01-23,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,59.93,True,False,64,55
+2026-01-24,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,26,38
+2026-01-25,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,154,34
+2026-01-26,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,126,28
+2026-01-27,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,99,27
+2026-01-28,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,71,28
+2026-01-29,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,42,29
+2026-01-30,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,5,37
+2026-01-31,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,124,43
+2026-02-01,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,86,38
+2026-02-02,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,52,34
+2026-02-03,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,188,26
+2026-02-04,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,165,23
+2026-02-05,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,136,29
+2026-02-06,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,89,47
+2026-02-07,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,51,38
+2026-02-08,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,18,33
+2026-02-09,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,158,22
+2026-02-10,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,137,21
+2026-02-11,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,59.93,True,False,104,33
+2026-02-12,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,59.93,True,False,72,32
+2026-02-13,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,63.92,True,False,8,64
+2026-02-14,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,8
+2026-02-15,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,122,40
+2026-02-16,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,91,31
+2026-02-17,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,67,24
+2026-02-18,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,212,17
+2026-02-19,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,178,34
+2026-02-20,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,147,31
+2026-02-21,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,123,24
+2026-02-22,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,94,29
+2026-02-23,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,71,23
+2026-02-24,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,51,20
+2026-02-25,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,12
+2026-02-26,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,0
+2026-02-27,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,138,24
+2026-02-28,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,97,41
+2026-03-01,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,71,26
+2026-03-02,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,49,22
+2026-03-03,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,28,21
+2026-03-04,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,63.92,True,False,1,27
+2026-03-05,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,63.92,True,False,135,28
+2026-03-06,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,59.93,True,False,95,40
+2026-03-07,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,72,23
+2026-03-08,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,41,31
+2026-03-09,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,5,36
+2026-03-10,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,5
+2026-03-11,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,140,22
+2026-03-12,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,119,21
+2026-03-13,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,93,26
+2026-03-14,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,49,44
+2026-03-15,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,20,29
+2026-03-16,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,20
+2026-03-17,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,137,25
+2026-03-18,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,118,19
+2026-03-19,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,92,26
+2026-03-20,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,55,37
+2026-03-21,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,14,41
+2026-03-22,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,14
+2026-03-23,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,136,26
+2026-03-24,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,110,26
+2026-03-25,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,67.92,True,False,80,30
+2026-03-26,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,67.92,True,False,49,31
+2026-03-27,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,67.92,True,False,7,42
+2026-03-28,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,7
+2026-03-29,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,128,34
+2026-03-30,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,93,35
+2026-03-31,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,79,14
+2026-04-01,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,53,26
+2026-04-02,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,25,28
+2026-04-03,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,25
+2026-04-04,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,121,41
+2026-04-05,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,84,37
+2026-04-06,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,63,21
+2026-04-07,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,198,27
+2026-04-08,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,177,21
+2026-04-09,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,151,26
+2026-04-10,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,116,35
+2026-04-11,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,76,40
+2026-04-12,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,50,26
+2026-04-13,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,182,30
+2026-04-14,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,155,27
+2026-04-15,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,59.93,True,False,123,32
+2026-04-16,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,59.93,True,False,67,56
+2026-04-17,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,59.93,True,False,5,62
+2026-04-18,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,5
+2026-04-19,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,130,32
+2026-04-20,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,103,27
+2026-04-21,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,76,27
+2026-04-22,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,57,19
+2026-04-23,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,18,39
+2026-04-24,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,18
+2026-04-25,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,114,48
+2026-04-26,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,76,38
+2026-04-27,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,38,38
+2026-04-28,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,169,31
+2026-04-29,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,145,24
+2026-04-30,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,118,27
+2026-05-01,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,88,30
+2026-05-02,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,47,41
+2026-05-03,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,9,38
+2026-05-04,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,147,24
+2026-05-05,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,128,19
+2026-05-06,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,67.92,True,False,103,25
+2026-05-07,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,67.92,True,False,52,51
+2026-05-08,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,59.93,True,False,7,45
+2026-05-09,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,7
+2026-05-10,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,12
+2026-05-11,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,0
+2026-05-12,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,0
+2026-05-13,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,140,22
+2026-05-14,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,119,21
+2026-05-15,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,85,34
+2026-05-16,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,61,24
+2026-05-17,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,23,38
+2026-05-18,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,23
+2026-05-19,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,137,25
+2026-05-20,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,119,18
+2026-05-21,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,93,26
+2026-05-22,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,60,33
+2026-05-23,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,13,47
+2026-05-24,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,13
+2026-05-25,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,133,29
+2026-05-26,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,115,18
+2026-05-27,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,59.93,True,False,86,29
+2026-05-28,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,67.92,True,False,49,37
+2026-05-29,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,63.92,True,False,8,41
+2026-05-30,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,8
+2026-05-31,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,144,18
+2026-06-01,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,119,25
+2026-06-02,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,98,21
+2026-06-03,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,77,21
+2026-06-04,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,46,31
+2026-06-05,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,11,35
+2026-06-06,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,139,34
+2026-06-07,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,103,36
+2026-06-08,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,80,23
+2026-06-09,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,63,17
+2026-06-10,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,41,22
+2026-06-11,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,18,23
+2026-06-12,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,145,35
+2026-06-13,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,118,27
+2026-06-14,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,95,23
+2026-06-15,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,68,27
+2026-06-16,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,12
+2026-06-17,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,63.92,True,True,0,0
+2026-06-18,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,67.92,True,False,127,35
+2026-06-19,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,63.92,True,False,75,52
+2026-06-20,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,48,27
+2026-06-21,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,178,32
+2026-06-22,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,152,26
+2026-06-23,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,122,30
+2026-06-24,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,97,25
+2026-06-25,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,71,26
+2026-06-26,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,37,34
+2026-06-27,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,160,39
+2026-06-28,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,130,30
+2026-06-29,SOL-RJ-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,94,36
+2026-01-01,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,58,8
+2026-01-02,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,34,24
+2026-01-03,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,16,18
+2026-01-04,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,81,14
+2026-01-05,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,69,12
+2026-01-06,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,60,9
+2026-01-07,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,48,12
+2026-01-08,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,34,14
+2026-01-09,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,15,19
+2026-01-10,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,79,15
+2026-01-11,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,65,14
+2026-01-12,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,44,21
+2026-01-13,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,31,13
+2026-01-14,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,20,11
+2026-01-15,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,6,14
+2026-01-16,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,57,28
+2026-01-17,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,47,10
+2026-01-18,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,24,23
+2026-01-19,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,141.75,True,True,0,5
+2026-01-20,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,151.2,True,True,0,0
+2026-01-21,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,151.2,True,True,0,0
+2026-01-22,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,69,10
+2026-01-23,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,47,22
+2026-01-24,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,18,29
+2026-01-25,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,75,22
+2026-01-26,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,58,17
+2026-01-27,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,47,11
+2026-01-28,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,33,14
+2026-01-29,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,13,20
+2026-01-30,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,13
+2026-01-31,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,49,30
+2026-02-01,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,28,21
+2026-02-02,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,13,15
+2026-02-03,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,80,12
+2026-02-04,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,69,11
+2026-02-05,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,57,12
+2026-02-06,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,38,19
+2026-02-07,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,16,22
+2026-02-08,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,3,13
+2026-02-09,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,141.75,True,False,65,17
+2026-02-10,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,141.75,True,False,53,12
+2026-02-11,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,141.75,True,False,39,14
+2026-02-12,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,20,19
+2026-02-13,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,1,19
+2026-02-14,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,1
+2026-02-15,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,66,13
+2026-02-16,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,54,12
+2026-02-17,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,39,15
+2026-02-18,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,28,11
+2026-02-19,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,14,14
+2026-02-20,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,14
+2026-02-21,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,58,21
+2026-02-22,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,43,15
+2026-02-23,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,34,9
+2026-02-24,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,26,8
+2026-02-25,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,5
+2026-02-26,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,0
+2026-02-27,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,57,22
+2026-02-28,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,46,11
+2026-03-01,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,36,10
+2026-03-02,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,160.65,True,False,21,15
+2026-03-03,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,160.65,True,False,10,11
+2026-03-04,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,151.2,True,True,0,10
+2026-03-05,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,65,14
+2026-03-06,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,49,16
+2026-03-07,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,35,14
+2026-03-08,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,21,14
+2026-03-09,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,8,13
+2026-03-10,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,8
+2026-03-11,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,76,3
+2026-03-12,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,65,11
+2026-03-13,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,44,21
+2026-03-14,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,23,21
+2026-03-15,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,4,19
+2026-03-16,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,4
+2026-03-17,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,71,8
+2026-03-18,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,61,10
+2026-03-19,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,49,12
+2026-03-20,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,36,13
+2026-03-21,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,16,20
+2026-03-22,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,7,9
+2026-03-23,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,160.65,True,False,63,23
+2026-03-24,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,160.65,True,False,45,18
+2026-03-25,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,141.75,True,False,24,21
+2026-03-26,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,94,9
+2026-03-27,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,79,15
+2026-03-28,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,60,19
+2026-03-29,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,43,17
+2026-03-30,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,33,10
+2026-03-31,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,21,12
+2026-04-01,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,91,9
+2026-04-02,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,80,11
+2026-04-03,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,5
+2026-04-04,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,54,25
+2026-04-05,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,41,13
+2026-04-06,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,28,13
+2026-04-07,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,89,18
+2026-04-08,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,80,9
+2026-04-09,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,70,10
+2026-04-10,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,54,16
+2026-04-11,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,38,16
+2026-04-12,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,25,13
+2026-04-13,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,151.2,True,False,77,27
+2026-04-14,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,151.2,True,False,68,9
+2026-04-15,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,151.2,True,False,53,15
+2026-04-16,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,42,11
+2026-04-17,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,13,29
+2026-04-18,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,13
+2026-04-19,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,59,20
+2026-04-20,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,40,19
+2026-04-21,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,24,16
+2026-04-22,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,92,11
+2026-04-23,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,69,23
+2026-04-24,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,44,25
+2026-04-25,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,25,19
+2026-04-26,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,5,20
+2026-04-27,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,5
+2026-04-28,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,66,13
+2026-04-29,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,55,11
+2026-04-30,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,33,22
+2026-05-01,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,94,18
+2026-05-02,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,73,21
+2026-05-03,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,53,20
+2026-05-04,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,151.2,True,False,34,19
+2026-05-05,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,160.65,True,False,23,11
+2026-05-06,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,151.2,True,False,6,17
+2026-05-07,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,70,15
+2026-05-08,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,54,16
+2026-05-09,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,27,27
+2026-05-10,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,5
+2026-05-11,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,0
+2026-05-12,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,True,0,0
+2026-05-13,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,66,13
+2026-05-14,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,48,18
+2026-05-15,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,30,18
+2026-05-16,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,87,22
+2026-05-17,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,65,22
+2026-05-18,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,51,14
+2026-05-19,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,44,7
+2026-05-20,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,33,11
+2026-05-21,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,16,17
+2026-05-22,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,76,19
+2026-05-23,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,60,16
+2026-05-24,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,40,20
+2026-05-25,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,141.75,True,False,20,20
+2026-05-26,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,141.75,True,False,6,14
+2026-05-27,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,151.2,True,True,0,6
+2026-05-28,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,62,17
+2026-05-29,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,45,17
+2026-05-30,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,26,19
+2026-05-31,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,88,17
+2026-06-01,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,75,13
+2026-06-02,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,69,6
+2026-06-03,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,58,11
+2026-06-04,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,42,16
+2026-06-05,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,31,11
+2026-06-06,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,87,23
+2026-06-07,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,74,13
+2026-06-08,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,64,10
+2026-06-09,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,47,17
+2026-06-10,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,38,9
+2026-06-11,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,30,8
+2026-06-12,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,79,30
+2026-06-13,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,72,7
+2026-06-14,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,65,7
+2026-06-15,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,160.65,True,False,40,25
+2026-06-16,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,151.2,True,True,0,5
+2026-06-17,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,151.2,True,True,0,0
+2026-06-18,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,73,6
+2026-06-19,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,57,16
+2026-06-20,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,42,15
+2026-06-21,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,26,16
+2026-06-22,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,16,10
+2026-06-23,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,4,12
+2026-06-24,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,75,8
+2026-06-25,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,66,9
+2026-06-26,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,48,18
+2026-06-27,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,30,18
+2026-06-28,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,14,16
+2026-06-29,SOL-SP-01,SOL-CC-201,Casa & Cozinha,189.0,189.0,False,False,4,10
+2026-01-01,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,125,31
+2026-01-02,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,86,39
+2026-01-03,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,40,46
+2026-01-04,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,184,43
+2026-01-05,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,149,35
+2026-01-06,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,119,30
+2026-01-07,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,89,30
+2026-01-08,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,41,48
+2026-01-09,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,1,40
+2026-01-10,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,146,42
+2026-01-11,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,71.92,True,False,100,46
+2026-01-12,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,71.92,True,False,63,37
+2026-01-13,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,71.92,True,False,215,35
+2026-01-14,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,173,42
+2026-01-15,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,145,28
+2026-01-16,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,101,44
+2026-01-17,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,52,49
+2026-01-18,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,19,33
+2026-01-19,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,True,0,14
+2026-01-20,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,True,0,0
+2026-01-21,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,True,0,0
+2026-01-22,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,148,39
+2026-01-23,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,105,43
+2026-01-24,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,56,49
+2026-01-25,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,203,40
+2026-01-26,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,173,30
+2026-01-27,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,149,24
+2026-01-28,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,121,28
+2026-01-29,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,82,39
+2026-01-30,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,43,39
+2026-01-31,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,188,42
+2026-02-01,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,71.92,True,False,137,51
+2026-02-02,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,71.92,True,False,78,59
+2026-02-03,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,67.43,True,False,223,42
+2026-02-04,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,189,34
+2026-02-05,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,165,24
+2026-02-06,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,124,41
+2026-02-07,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,84,40
+2026-02-08,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,45,39
+2026-02-09,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,208,24
+2026-02-10,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,173,35
+2026-02-11,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,147,26
+2026-02-12,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,118,29
+2026-02-13,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,82,36
+2026-02-14,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,49,33
+2026-02-15,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,186,50
+2026-02-16,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,149,37
+2026-02-17,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,128,21
+2026-02-18,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,97,31
+2026-02-19,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,58,39
+2026-02-20,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,17,41
+2026-02-21,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,172,32
+2026-02-22,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,71.92,True,False,131,41
+2026-02-23,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,67.43,True,False,93,38
+2026-02-24,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,67.43,True,False,55,38
+2026-02-25,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,True,0,14
+2026-02-26,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,True,0,0
+2026-02-27,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,145,42
+2026-02-28,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,112,33
+2026-03-01,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,82,30
+2026-03-02,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,59,23
+2026-03-03,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,36,23
+2026-03-04,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,10,26
+2026-03-05,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,171,26
+2026-03-06,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,141,30
+2026-03-07,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,102,39
+2026-03-08,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,71,31
+2026-03-09,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,49,22
+2026-03-10,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,29,20
+2026-03-11,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,185,31
+2026-03-12,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,161,24
+2026-03-13,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,131,30
+2026-03-14,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,84,47
+2026-03-15,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,67.43,True,False,46,38
+2026-03-16,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,71.92,True,False,25,21
+2026-03-17,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,71.92,True,False,178,34
+2026-03-18,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,158,20
+2026-03-19,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,123,35
+2026-03-20,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,85,38
+2026-03-21,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,57,28
+2026-03-22,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,12,45
+2026-03-23,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,171,28
+2026-03-24,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,146,25
+2026-03-25,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,116,30
+2026-03-26,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,90,26
+2026-03-27,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,58,32
+2026-03-28,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,20,38
+2026-03-29,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,174,33
+2026-03-30,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,134,40
+2026-03-31,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,104,30
+2026-04-01,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,77,27
+2026-04-02,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,43,34
+2026-04-03,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,True,0,14
+2026-04-04,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,151,36
+2026-04-05,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,71.92,True,False,105,46
+2026-04-06,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,71.92,True,False,64,41
+2026-04-07,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,76.42,True,False,207,44
+2026-04-08,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,184,23
+2026-04-09,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,150,34
+2026-04-10,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,122,28
+2026-04-11,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,72,50
+2026-04-12,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,35,37
+2026-04-13,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,193,29
+2026-04-14,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,159,34
+2026-04-15,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,135,24
+2026-04-16,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,98,37
+2026-04-17,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,54,44
+2026-04-18,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,12,42
+2026-04-19,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,152,47
+2026-04-20,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,116,36
+2026-04-21,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,77,39
+2026-04-22,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,240,24
+2026-04-23,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,215,25
+2026-04-24,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,183,32
+2026-04-25,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,132,51
+2026-04-26,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,71.92,True,False,71,61
+2026-04-27,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,71.92,True,False,21,50
+2026-04-28,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,67.43,True,False,164,44
+2026-04-29,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,137,27
+2026-04-30,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,109,28
+2026-05-01,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,71,38
+2026-05-02,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,33,38
+2026-05-03,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,True,0,33
+2026-05-04,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,146,41
+2026-05-05,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,113,33
+2026-05-06,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,89,24
+2026-05-07,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,46,43
+2026-05-08,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,3,43
+2026-05-09,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,True,0,3
+2026-05-10,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,True,0,14
+2026-05-11,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,True,0,0
+2026-05-12,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,True,0,0
+2026-05-13,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,169,18
+2026-05-14,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,139,30
+2026-05-15,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,105,34
+2026-05-16,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,61,44
+2026-05-17,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,67.43,True,False,12,49
+2026-05-18,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,67.43,True,True,0,12
+2026-05-19,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,76.42,True,False,141,46
+2026-05-20,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,115,26
+2026-05-21,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,81,34
+2026-05-22,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,44,37
+2026-05-23,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,True,0,44
+2026-05-24,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,True,0,0
+2026-05-25,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,159,28
+2026-05-26,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,139,20
+2026-05-27,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,111,28
+2026-05-28,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,89,22
+2026-05-29,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,57,32
+2026-05-30,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,23,34
+2026-05-31,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,182,28
+2026-06-01,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,154,28
+2026-06-02,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,135,19
+2026-06-03,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,115,20
+2026-06-04,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,85,30
+2026-06-05,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,40,45
+2026-06-06,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,192,35
+2026-06-07,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,71.92,True,False,153,39
+2026-06-08,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,76.42,True,False,110,43
+2026-06-09,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,67.43,True,False,82,28
+2026-06-10,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,58,24
+2026-06-11,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,28,30
+2026-06-12,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,176,39
+2026-06-13,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,144,32
+2026-06-14,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,113,31
+2026-06-15,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,81,32
+2026-06-16,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,True,0,14
+2026-06-17,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,True,0,0
+2026-06-18,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,170,17
+2026-06-19,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,141,29
+2026-06-20,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,106,35
+2026-06-21,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,64,42
+2026-06-22,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,34,30
+2026-06-23,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,14,20
+2026-06-24,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,172,29
+2026-06-25,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,130,42
+2026-06-26,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,96,34
+2026-06-27,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,89.9,False,False,61,35
+2026-06-28,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,67.43,True,False,16,45
+2026-06-29,SOL-SP-01,SOL-CC-202,Casa & Cozinha,89.9,76.42,True,True,0,16
+2026-01-01,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,187.43,True,False,61,23
+2026-01-02,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,212.41,True,False,23,38
+2026-01-03,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,6,17
+2026-01-04,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,88,19
+2026-01-05,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,69,19
+2026-01-06,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,55,14
+2026-01-07,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,39,16
+2026-01-08,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,17,22
+2026-01-09,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,17
+2026-01-10,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,72,29
+2026-01-11,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,50,22
+2026-01-12,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,37,13
+2026-01-13,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,125,13
+2026-01-14,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,110,15
+2026-01-15,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,97,13
+2026-01-16,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,76,21
+2026-01-17,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,52,24
+2026-01-18,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,26,26
+2026-01-19,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,7
+2026-01-20,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,0
+2026-01-21,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,187.43,True,True,0,0
+2026-01-22,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,187.43,True,False,71,30
+2026-01-23,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,187.43,True,False,29,42
+2026-01-24,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,3,26
+2026-01-25,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,88,16
+2026-01-26,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,70,18
+2026-01-27,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,51,19
+2026-01-28,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,35,16
+2026-01-29,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,19,16
+2026-01-30,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,19
+2026-01-31,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,77,24
+2026-02-01,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,58,19
+2026-02-02,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,43,15
+2026-02-03,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,26,17
+2026-02-04,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,7,19
+2026-02-05,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,7
+2026-02-06,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,82,19
+2026-02-07,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,66,16
+2026-02-08,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,45,21
+2026-02-09,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,27,18
+2026-02-10,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,10,17
+2026-02-11,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,212.41,True,True,0,10
+2026-02-12,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,199.92,True,False,78,23
+2026-02-13,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,199.92,True,False,41,37
+2026-02-14,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,15,26
+2026-02-15,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,99,17
+2026-02-16,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,76,23
+2026-02-17,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,66,10
+2026-02-18,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,51,15
+2026-02-19,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,30,21
+2026-02-20,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,5,25
+2026-02-21,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,83,23
+2026-02-22,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,62,21
+2026-02-23,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,47,15
+2026-02-24,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,34,13
+2026-02-25,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,7
+2026-02-26,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,0
+2026-02-27,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,72,29
+2026-02-28,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,54,18
+2026-03-01,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,36,18
+2026-03-02,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,129,8
+2026-03-03,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,116,13
+2026-03-04,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,212.41,True,False,101,15
+2026-03-05,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,199.92,True,False,80,21
+2026-03-06,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,199.92,True,False,58,22
+2026-03-07,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,45,13
+2026-03-08,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,30,15
+2026-03-09,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,13,17
+2026-03-10,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,4,9
+2026-03-11,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,92,13
+2026-03-12,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,79,13
+2026-03-13,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,62,17
+2026-03-14,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,45,17
+2026-03-15,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,32,13
+2026-03-16,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,17,15
+2026-03-17,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,102,16
+2026-03-18,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,91,11
+2026-03-19,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,73,18
+2026-03-20,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,44,29
+2026-03-21,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,29,15
+2026-03-22,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,9,20
+2026-03-23,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,98,12
+2026-03-24,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,85,13
+2026-03-25,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,187.43,True,False,69,16
+2026-03-26,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,212.41,True,False,43,26
+2026-03-27,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,212.41,True,False,8,35
+2026-03-28,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,8
+2026-03-29,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,78,23
+2026-03-30,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,67,11
+2026-03-31,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,46,21
+2026-04-01,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,34,12
+2026-04-02,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,15,19
+2026-04-03,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,15
+2026-04-04,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,69,32
+2026-04-05,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,48,21
+2026-04-06,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,34,14
+2026-04-07,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,119,16
+2026-04-08,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,103,16
+2026-04-09,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,87,16
+2026-04-10,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,61,26
+2026-04-11,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,37,24
+2026-04-12,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,19,18
+2026-04-13,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,97,23
+2026-04-14,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,89,8
+2026-04-15,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,199.92,True,False,72,17
+2026-04-16,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,212.41,True,False,51,21
+2026-04-17,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,212.41,True,False,22,29
+2026-04-18,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,2,20
+2026-04-19,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,79,24
+2026-04-20,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,62,17
+2026-04-21,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,46,16
+2026-04-22,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,25,21
+2026-04-23,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,11,14
+2026-04-24,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,11
+2026-04-25,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,77,24
+2026-04-26,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,56,21
+2026-04-27,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,35,21
+2026-04-28,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,125,11
+2026-04-29,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,109,16
+2026-04-30,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,91,18
+2026-05-01,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,64,27
+2026-05-02,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,45,19
+2026-05-03,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,24,21
+2026-05-04,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,108,17
+2026-05-05,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,95,13
+2026-05-06,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,212.41,True,False,65,30
+2026-05-07,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,187.43,True,False,42,23
+2026-05-08,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,187.43,True,False,4,38
+2026-05-09,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,4
+2026-05-10,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,7
+2026-05-11,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,0
+2026-05-12,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,0
+2026-05-13,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,85,16
+2026-05-14,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,65,20
+2026-05-15,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,33,32
+2026-05-16,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,100,34
+2026-05-17,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,78,22
+2026-05-18,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,65,13
+2026-05-19,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,57,8
+2026-05-20,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,47,10
+2026-05-21,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,30,17
+2026-05-22,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,109,22
+2026-05-23,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,83,26
+2026-05-24,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,70,13
+2026-05-25,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,61,9
+2026-05-26,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,49,12
+2026-05-27,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,187.43,True,False,28,21
+2026-05-28,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,187.43,True,False,103,26
+2026-05-29,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,187.43,True,False,76,27
+2026-05-30,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,61,15
+2026-05-31,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,34,27
+2026-06-01,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,20,14
+2026-06-02,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,4,16
+2026-06-03,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,97,8
+2026-06-04,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,81,16
+2026-06-05,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,60,21
+2026-06-06,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,35,25
+2026-06-07,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,17,18
+2026-06-08,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,17
+2026-06-09,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,91,10
+2026-06-10,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,77,14
+2026-06-11,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,68,9
+2026-06-12,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,52,16
+2026-06-13,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,30,22
+2026-06-14,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,10,20
+2026-06-15,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,99,12
+2026-06-16,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,True,0,7
+2026-06-17,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,187.43,True,True,0,0
+2026-06-18,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,187.43,True,False,83,18
+2026-06-19,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,187.43,True,False,49,34
+2026-06-20,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,23,26
+2026-06-21,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,102,22
+2026-06-22,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,89,13
+2026-06-23,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,83,6
+2026-06-24,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,67,16
+2026-06-25,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,57,10
+2026-06-26,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,31,26
+2026-06-27,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,109,23
+2026-06-28,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,79,30
+2026-06-29,SOL-SP-01,SOL-EL-101,Eletrônicos,249.9,249.9,False,False,61,18
+2026-01-01,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,112,20
+2026-01-02,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,80,32
+2026-01-03,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,54,26
+2026-01-04,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,184,28
+2026-01-05,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,158,26
+2026-01-06,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,133,25
+2026-01-07,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,111,22
+2026-01-08,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,82,29
+2026-01-09,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,47,35
+2026-01-10,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,168,37
+2026-01-11,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,131,37
+2026-01-12,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,100,31
+2026-01-13,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,71,29
+2026-01-14,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,48,23
+2026-01-15,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,95.92,True,False,7,41
+2026-01-16,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,95.92,True,False,103,62
+2026-01-17,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,89.93,True,False,50,53
+2026-01-18,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,19,31
+2026-01-19,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,True,0,11
+2026-01-20,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,True,0,0
+2026-01-21,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,True,0,0
+2026-01-22,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,132,26
+2026-01-23,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,87,45
+2026-01-24,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,57,30
+2026-01-25,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,188,27
+2026-01-26,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,154,34
+2026-01-27,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,126,28
+2026-01-28,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,103,23
+2026-01-29,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,73,30
+2026-01-30,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,43,30
+2026-01-31,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,166,35
+2026-02-01,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,127,39
+2026-02-02,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,99,28
+2026-02-03,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,86,13
+2026-02-04,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,65,21
+2026-02-05,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,95.92,True,False,24,41
+2026-02-06,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,101.92,True,False,137,45
+2026-02-07,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,101.92,True,False,84,53
+2026-02-08,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,48,36
+2026-02-09,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,189,17
+2026-02-10,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,165,24
+2026-02-11,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,136,29
+2026-02-12,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,105,31
+2026-02-13,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,71,34
+2026-02-14,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,35,36
+2026-02-15,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,165,28
+2026-02-16,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,138,27
+2026-02-17,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,117,21
+2026-02-18,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,93,24
+2026-02-19,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,70,23
+2026-02-20,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,39,31
+2026-02-21,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,163,34
+2026-02-22,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,137,26
+2026-02-23,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,111,26
+2026-02-24,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,97,14
+2026-02-25,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,True,0,11
+2026-02-26,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,89.93,True,True,0,0
+2026-02-27,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,95.92,True,False,110,48
+2026-02-28,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,101.92,True,False,69,41
+2026-03-01,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,50,19
+2026-03-02,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,179,29
+2026-03-03,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,161,18
+2026-03-04,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,148,13
+2026-03-05,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,121,27
+2026-03-06,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,84,37
+2026-03-07,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,49,35
+2026-03-08,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,184,23
+2026-03-09,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,155,29
+2026-03-10,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,135,20
+2026-03-11,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,109,26
+2026-03-12,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,90,19
+2026-03-13,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,63,27
+2026-03-14,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,195,26
+2026-03-15,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,169,26
+2026-03-16,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,139,30
+2026-03-17,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,126,13
+2026-03-18,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,103,23
+2026-03-19,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,101.92,True,False,71,32
+2026-03-20,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,101.92,True,False,26,45
+2026-03-21,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,95.92,True,True,0,26
+2026-03-22,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,True,0,0
+2026-03-23,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,143,15
+2026-03-24,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,120,23
+2026-03-25,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,100,20
+2026-03-26,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,71,29
+2026-03-27,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,42,29
+2026-03-28,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,14,28
+2026-03-29,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,133,39
+2026-03-30,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,103,30
+2026-03-31,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,79,24
+2026-04-01,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,61,18
+2026-04-02,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,38,23
+2026-04-03,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,True,0,11
+2026-04-04,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,118,40
+2026-04-05,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,85,33
+2026-04-06,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,57,28
+2026-04-07,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,199,16
+2026-04-08,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,179,20
+2026-04-09,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,89.93,True,False,139,40
+2026-04-10,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,95.92,True,False,104,35
+2026-04-11,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,95.92,True,False,67,37
+2026-04-12,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,39,28
+2026-04-13,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,170,27
+2026-04-14,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,139,31
+2026-04-15,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,114,25
+2026-04-16,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,88,26
+2026-04-17,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,55,33
+2026-04-18,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,22,33
+2026-04-19,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,142,38
+2026-04-20,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,115,27
+2026-04-21,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,101,14
+2026-04-22,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,73,28
+2026-04-23,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,56,17
+2026-04-24,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,8,48
+2026-04-25,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,135,31
+2026-04-26,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,109,26
+2026-04-27,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,84,25
+2026-04-28,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,58,26
+2026-04-29,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,31,27
+2026-04-30,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,95.92,True,True,0,31
+2026-05-01,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,101.92,True,False,93,65
+2026-05-02,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,101.92,True,False,44,49
+2026-05-03,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,13,31
+2026-05-04,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,141,30
+2026-05-05,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,118,23
+2026-05-06,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,102,16
+2026-05-07,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,76,26
+2026-05-08,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,47,29
+2026-05-09,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,8,39
+2026-05-10,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,True,0,11
+2026-05-11,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,True,0,0
+2026-05-12,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,True,0,0
+2026-05-13,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,140,18
+2026-05-14,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,112,28
+2026-05-15,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,77,35
+2026-05-16,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,47,30
+2026-05-17,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,15,32
+2026-05-18,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,True,0,15
+2026-05-19,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,140,18
+2026-05-20,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,122,18
+2026-05-21,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,101.92,True,False,88,34
+2026-05-22,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,95.92,True,False,38,50
+2026-05-23,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,101.92,True,True,0,38
+2026-05-24,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,True,0,0
+2026-05-25,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,135,23
+2026-05-26,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,108,27
+2026-05-27,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,85,23
+2026-05-28,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,48,37
+2026-05-29,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,8,40
+2026-05-30,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,True,0,8
+2026-05-31,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,123,35
+2026-06-01,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,99,24
+2026-06-02,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,76,23
+2026-06-03,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,55,21
+2026-06-04,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,27,28
+2026-06-05,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,3,24
+2026-06-06,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,133,28
+2026-06-07,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,98,35
+2026-06-08,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,78,20
+2026-06-09,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,57,21
+2026-06-10,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,38,19
+2026-06-11,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,89.93,True,False,8,30
+2026-06-12,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,89.93,True,False,132,34
+2026-06-13,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,101.92,True,False,93,39
+2026-06-14,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,70,23
+2026-06-15,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,50,20
+2026-06-16,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,True,0,11
+2026-06-17,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,True,0,0
+2026-06-18,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,122,36
+2026-06-19,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,91,31
+2026-06-20,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,64,27
+2026-06-21,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,203,19
+2026-06-22,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,181,22
+2026-06-23,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,158,23
+2026-06-24,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,142,16
+2026-06-25,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,115,27
+2026-06-26,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,86,29
+2026-06-27,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,55,31
+2026-06-28,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,False,20,35
+2026-06-29,SOL-SP-01,SOL-EL-102,Eletrônicos,119.9,119.9,False,True,0,20
+2026-01-01,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,40,14
+2026-01-02,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,30,10
+2026-01-03,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,13,17
+2026-01-04,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,73,5
+2026-01-05,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,62,11
+2026-01-06,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,54,8
+2026-01-07,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,41,13
+2026-01-08,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,30,11
+2026-01-09,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,10,20
+2026-01-10,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,63,12
+2026-01-11,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,45,18
+2026-01-12,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,29,16
+2026-01-13,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,18,11
+2026-01-14,SOL-SP-01,SOL-VS-301,Vestuário,299.0,224.25,True,False,3,15
+2026-01-15,SOL-SP-01,SOL-VS-301,Vestuário,299.0,254.15,True,True,0,3
+2026-01-16,SOL-SP-01,SOL-VS-301,Vestuário,299.0,254.15,True,False,38,27
+2026-01-17,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,21,17
+2026-01-18,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,4,17
+2026-01-19,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,4
+2026-01-20,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,0
+2026-01-21,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,0
+2026-01-22,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,55,10
+2026-01-23,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,38,17
+2026-01-24,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,20,18
+2026-01-25,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,71,14
+2026-01-26,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,64,7
+2026-01-27,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,56,8
+2026-01-28,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,47,9
+2026-01-29,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,36,11
+2026-01-30,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,18,18
+2026-01-31,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,66,17
+2026-02-01,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,52,14
+2026-02-02,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,37,15
+2026-02-03,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,27,10
+2026-02-04,SOL-SP-01,SOL-VS-301,Vestuário,299.0,254.15,True,False,7,20
+2026-02-05,SOL-SP-01,SOL-VS-301,Vestuário,299.0,239.2,True,True,0,7
+2026-02-06,SOL-SP-01,SOL-VS-301,Vestuário,299.0,254.15,True,False,28,37
+2026-02-07,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,11,17
+2026-02-08,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,11
+2026-02-09,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,56,9
+2026-02-10,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,47,9
+2026-02-11,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,38,9
+2026-02-12,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,28,10
+2026-02-13,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,11,17
+2026-02-14,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,11
+2026-02-15,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,56,9
+2026-02-16,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,43,13
+2026-02-17,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,31,12
+2026-02-18,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,26,5
+2026-02-19,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,19,7
+2026-02-20,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,5,14
+2026-02-21,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,57,13
+2026-02-22,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,37,20
+2026-02-23,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,27,10
+2026-02-24,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,79,13
+2026-02-25,SOL-SP-01,SOL-VS-301,Vestuário,299.0,254.15,True,True,0,4
+2026-02-26,SOL-SP-01,SOL-VS-301,Vestuário,299.0,239.2,True,True,0,0
+2026-02-27,SOL-SP-01,SOL-VS-301,Vestuário,299.0,224.25,True,False,44,21
+2026-02-28,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,30,14
+2026-03-01,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,19,11
+2026-03-02,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,74,10
+2026-03-03,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,62,12
+2026-03-04,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,54,8
+2026-03-05,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,43,11
+2026-03-06,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,30,13
+2026-03-07,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,22,8
+2026-03-08,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,77,10
+2026-03-09,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,70,7
+2026-03-10,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,61,9
+2026-03-11,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,55,6
+2026-03-12,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,43,12
+2026-03-13,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,30,13
+2026-03-14,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,22,8
+2026-03-15,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,14,8
+2026-03-16,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,14
+2026-03-17,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,58,7
+2026-03-18,SOL-SP-01,SOL-VS-301,Vestuário,299.0,254.15,True,False,43,15
+2026-03-19,SOL-SP-01,SOL-VS-301,Vestuário,299.0,224.25,True,False,30,13
+2026-03-20,SOL-SP-01,SOL-VS-301,Vestuário,299.0,224.25,True,False,5,25
+2026-03-21,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,5
+2026-03-22,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,0
+2026-03-23,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,55,10
+2026-03-24,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,47,8
+2026-03-25,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,41,6
+2026-03-26,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,34,7
+2026-03-27,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,18,16
+2026-03-28,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,2,16
+2026-03-29,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,49,18
+2026-03-30,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,39,10
+2026-03-31,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,33,6
+2026-04-01,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,27,6
+2026-04-02,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,19,8
+2026-04-03,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,4
+2026-04-04,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,49,16
+2026-04-05,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,30,19
+2026-04-06,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,19,11
+2026-04-07,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,74,10
+2026-04-08,SOL-SP-01,SOL-VS-301,Vestuário,299.0,254.15,True,False,58,16
+2026-04-09,SOL-SP-01,SOL-VS-301,Vestuário,299.0,239.2,True,False,35,23
+2026-04-10,SOL-SP-01,SOL-VS-301,Vestuário,299.0,224.25,True,False,15,20
+2026-04-11,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,15
+2026-04-12,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,0
+2026-04-13,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,55,10
+2026-04-14,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,47,8
+2026-04-15,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,41,6
+2026-04-16,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,28,13
+2026-04-17,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,7,21
+2026-04-18,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,7
+2026-04-19,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,51,14
+2026-04-20,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,39,12
+2026-04-21,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,32,7
+2026-04-22,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,26,6
+2026-04-23,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,11,15
+2026-04-24,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,11
+2026-04-25,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,55,10
+2026-04-26,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,38,17
+2026-04-27,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,25,13
+2026-04-28,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,79,11
+2026-04-29,SOL-SP-01,SOL-VS-301,Vestuário,299.0,239.2,True,False,68,11
+2026-04-30,SOL-SP-01,SOL-VS-301,Vestuário,299.0,239.2,True,False,49,19
+2026-05-01,SOL-SP-01,SOL-VS-301,Vestuário,299.0,224.25,True,False,34,15
+2026-05-02,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,16,18
+2026-05-03,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,16
+2026-05-04,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,52,13
+2026-05-05,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,42,10
+2026-05-06,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,31,11
+2026-05-07,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,23,8
+2026-05-08,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,23
+2026-05-09,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,0
+2026-05-10,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,4
+2026-05-11,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,0
+2026-05-12,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,0
+2026-05-13,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,55,10
+2026-05-14,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,43,12
+2026-05-15,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,28,15
+2026-05-16,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,19,9
+2026-05-17,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,1,18
+2026-05-18,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,1
+2026-05-19,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,53,12
+2026-05-20,SOL-SP-01,SOL-VS-301,Vestuário,299.0,239.2,True,False,37,16
+2026-05-21,SOL-SP-01,SOL-VS-301,Vestuário,299.0,254.15,True,False,20,17
+2026-05-22,SOL-SP-01,SOL-VS-301,Vestuário,299.0,224.25,True,False,64,21
+2026-05-23,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,49,15
+2026-05-24,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,37,12
+2026-05-25,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,30,7
+2026-05-26,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,20,10
+2026-05-27,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,17,3
+2026-05-28,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,72,10
+2026-05-29,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,57,15
+2026-05-30,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,39,18
+2026-05-31,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,25,14
+2026-06-01,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,19,6
+2026-06-02,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,16,3
+2026-06-03,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,73,8
+2026-06-04,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,63,10
+2026-06-05,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,47,16
+2026-06-06,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,33,14
+2026-06-07,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,23,10
+2026-06-08,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,10,13
+2026-06-09,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,66,9
+2026-06-10,SOL-SP-01,SOL-VS-301,Vestuário,299.0,224.25,True,False,51,15
+2026-06-11,SOL-SP-01,SOL-VS-301,Vestuário,299.0,224.25,True,False,31,20
+2026-06-12,SOL-SP-01,SOL-VS-301,Vestuário,299.0,224.25,True,False,5,26
+2026-06-13,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,5
+2026-06-14,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,0
+2026-06-15,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,56,9
+2026-06-16,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,4
+2026-06-17,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,True,0,0
+2026-06-18,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,53,12
+2026-06-19,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,42,11
+2026-06-20,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,32,10
+2026-06-21,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,22,10
+2026-06-22,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,11,11
+2026-06-23,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,2,9
+2026-06-24,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,58,9
+2026-06-25,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,44,14
+2026-06-26,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,26,18
+2026-06-27,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,72,19
+2026-06-28,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,62,10
+2026-06-29,SOL-SP-01,SOL-VS-301,Vestuário,299.0,299.0,False,False,49,13
+2026-01-01,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,144,36
+2026-01-02,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,84,60
+2026-01-03,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,40,44
+2026-01-04,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,197,59
+2026-01-05,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,157,40
+2026-01-06,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,128,29
+2026-01-07,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,96,32
+2026-01-08,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,66,30
+2026-01-09,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,26,40
+2026-01-10,SOL-SP-01,SOL-VS-302,Vestuário,79.9,67.92,True,False,179,63
+2026-01-11,SOL-SP-01,SOL-VS-302,Vestuário,79.9,63.92,True,False,110,69
+2026-01-12,SOL-SP-01,SOL-VS-302,Vestuário,79.9,63.92,True,False,59,51
+2026-01-13,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,252,23
+2026-01-14,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,217,35
+2026-01-15,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,180,37
+2026-01-16,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,128,52
+2026-01-17,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,73,55
+2026-01-18,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,30,43
+2026-01-19,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,16
+2026-01-20,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,0
+2026-01-21,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,0
+2026-01-22,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,192,24
+2026-01-23,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,138,54
+2026-01-24,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,83,55
+2026-01-25,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,238,61
+2026-01-26,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,194,44
+2026-01-27,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,156,38
+2026-01-28,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,127,29
+2026-01-29,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,82,45
+2026-01-30,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,30,52
+2026-01-31,SOL-SP-01,SOL-VS-302,Vestuário,79.9,59.93,True,False,164,82
+2026-02-01,SOL-SP-01,SOL-VS-302,Vestuário,79.9,63.92,True,False,94,70
+2026-02-02,SOL-SP-01,SOL-VS-302,Vestuário,79.9,63.92,True,False,43,51
+2026-02-03,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,220,39
+2026-02-04,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,188,32
+2026-02-05,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,155,33
+2026-02-06,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,110,45
+2026-02-07,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,54,56
+2026-02-08,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,11,43
+2026-02-09,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,183,44
+2026-02-10,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,148,35
+2026-02-11,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,112,36
+2026-02-12,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,77,35
+2026-02-13,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,33,44
+2026-02-14,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,33
+2026-02-15,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,174,42
+2026-02-16,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,127,47
+2026-02-17,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,95,32
+2026-02-18,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,73,22
+2026-02-19,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,42,31
+2026-02-20,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,42
+2026-02-21,SOL-SP-01,SOL-VS-302,Vestuário,79.9,67.92,True,False,166,50
+2026-02-22,SOL-SP-01,SOL-VS-302,Vestuário,79.9,67.92,True,False,113,53
+2026-02-23,SOL-SP-01,SOL-VS-302,Vestuário,79.9,67.92,True,False,77,36
+2026-02-24,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,263,30
+2026-02-25,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,16
+2026-02-26,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,0
+2026-02-27,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,175,41
+2026-02-28,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,134,41
+2026-03-01,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,77,57
+2026-03-02,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,251,42
+2026-03-03,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,220,31
+2026-03-04,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,192,28
+2026-03-05,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,161,31
+2026-03-06,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,124,37
+2026-03-07,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,90,34
+2026-03-08,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,280,26
+2026-03-09,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,245,35
+2026-03-10,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,220,25
+2026-03-11,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,192,28
+2026-03-12,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,159,33
+2026-03-13,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,114,45
+2026-03-14,SOL-SP-01,SOL-VS-302,Vestuário,79.9,67.92,True,False,60,54
+2026-03-15,SOL-SP-01,SOL-VS-302,Vestuário,79.9,59.93,True,False,13,47
+2026-03-16,SOL-SP-01,SOL-VS-302,Vestuário,79.9,67.92,True,True,0,13
+2026-03-17,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,190,26
+2026-03-18,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,155,35
+2026-03-19,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,117,38
+2026-03-20,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,63,54
+2026-03-21,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,23,40
+2026-03-22,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,23
+2026-03-23,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,181,35
+2026-03-24,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,152,29
+2026-03-25,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,127,25
+2026-03-26,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,99,28
+2026-03-27,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,50,49
+2026-03-28,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,50
+2026-03-29,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,167,49
+2026-03-30,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,128,39
+2026-03-31,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,90,38
+2026-04-01,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,279,27
+2026-04-02,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,241,38
+2026-04-03,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,16
+2026-04-04,SOL-SP-01,SOL-VS-302,Vestuário,79.9,59.93,True,False,158,58
+2026-04-05,SOL-SP-01,SOL-VS-302,Vestuário,79.9,63.92,True,False,89,69
+2026-04-06,SOL-SP-01,SOL-VS-302,Vestuário,79.9,67.92,True,False,36,53
+2026-04-07,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,220,32
+2026-04-08,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,186,34
+2026-04-09,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,143,43
+2026-04-10,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,86,57
+2026-04-11,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,45,41
+2026-04-12,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,45
+2026-04-13,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,168,48
+2026-04-14,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,131,37
+2026-04-15,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,107,24
+2026-04-16,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,73,34
+2026-04-17,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,15,58
+2026-04-18,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,15
+2026-04-19,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,176,40
+2026-04-20,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,128,48
+2026-04-21,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,96,32
+2026-04-22,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,73,23
+2026-04-23,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,29,44
+2026-04-24,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,29
+2026-04-25,SOL-SP-01,SOL-VS-302,Vestuário,79.9,67.92,True,False,127,89
+2026-04-26,SOL-SP-01,SOL-VS-302,Vestuário,79.9,63.92,True,False,61,66
+2026-04-27,SOL-SP-01,SOL-VS-302,Vestuário,79.9,63.92,True,True,0,61
+2026-04-28,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,174,42
+2026-04-29,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,137,37
+2026-04-30,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,95,42
+2026-05-01,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,40,55
+2026-05-02,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,40
+2026-05-03,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,0
+2026-05-04,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,182,34
+2026-05-05,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,151,31
+2026-05-06,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,120,31
+2026-05-07,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,77,43
+2026-05-08,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,19,58
+2026-05-09,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,19
+2026-05-10,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,16
+2026-05-11,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,0
+2026-05-12,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,0
+2026-05-13,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,180,36
+2026-05-14,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,149,31
+2026-05-15,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,100,49
+2026-05-16,SOL-SP-01,SOL-VS-302,Vestuário,79.9,63.92,True,False,21,79
+2026-05-17,SOL-SP-01,SOL-VS-302,Vestuário,79.9,59.93,True,True,0,21
+2026-05-18,SOL-SP-01,SOL-VS-302,Vestuário,79.9,67.92,True,True,0,0
+2026-05-19,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,174,42
+2026-05-20,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,142,32
+2026-05-21,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,111,31
+2026-05-22,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,70,41
+2026-05-23,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,21,49
+2026-05-24,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,21
+2026-05-25,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,189,27
+2026-05-26,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,165,24
+2026-05-27,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,143,22
+2026-05-28,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,113,30
+2026-05-29,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,77,36
+2026-05-30,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,33,44
+2026-05-31,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,211,38
+2026-06-01,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,188,23
+2026-06-02,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,157,31
+2026-06-03,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,124,33
+2026-06-04,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,87,37
+2026-06-05,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,49,38
+2026-06-06,SOL-SP-01,SOL-VS-302,Vestuário,79.9,63.92,True,False,199,66
+2026-06-07,SOL-SP-01,SOL-VS-302,Vestuário,79.9,67.92,True,False,142,57
+2026-06-08,SOL-SP-01,SOL-VS-302,Vestuário,79.9,59.93,True,False,105,37
+2026-06-09,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,77,28
+2026-06-10,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,57,20
+2026-06-11,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,28,29
+2026-06-12,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,184,60
+2026-06-13,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,138,46
+2026-06-14,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,96,42
+2026-06-15,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,70,26
+2026-06-16,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,16
+2026-06-17,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,True,0,0
+2026-06-18,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,183,33
+2026-06-19,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,145,38
+2026-06-20,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,108,37
+2026-06-21,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,79,29
+2026-06-22,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,38,41
+2026-06-23,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,13,25
+2026-06-24,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,197,32
+2026-06-25,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,165,32
+2026-06-26,SOL-SP-01,SOL-VS-302,Vestuário,79.9,79.9,False,False,130,35
+2026-06-27,SOL-SP-01,SOL-VS-302,Vestuário,79.9,63.92,True,False,53,77
+2026-06-28,SOL-SP-01,SOL-VS-302,Vestuário,79.9,59.93,True,True,0,53
+2026-06-29,SOL-SP-01,SOL-VS-302,Vestuário,79.9,67.92,True,True,0,0
